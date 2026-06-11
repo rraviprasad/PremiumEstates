@@ -1,0 +1,80 @@
+export const MOCK_PROPERTIES = [
+  {
+    id: '1',
+    title: 'Luxury Villa with Ocean View',
+    type: 'Villa',
+    status: 'Sale',
+    price: 2500000,
+    location: 'Beverly Hills, CA',
+    bedrooms: 5,
+    bathrooms: 6,
+    area: 4500,
+    image: 'https://images.unsplash.com/photo-1613490908578-816738914b7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'Sarah Johnson'
+  },
+  {
+    id: '2',
+    title: 'Modern Downtown Apartment',
+    type: 'Apartment',
+    status: 'Rent',
+    price: 3500,
+    location: 'Manhattan, NY',
+    bedrooms: 2,
+    bathrooms: 2,
+    area: 1200,
+    image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'Michael Chen'
+  },
+  {
+    id: '3',
+    title: 'Spacious Family Home',
+    type: 'House',
+    status: 'Sale',
+    price: 850000,
+    location: 'Austin, TX',
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 2800,
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'Jessica Williams'
+  },
+  {
+    id: '4',
+    title: 'Minimalist Studio Loft',
+    type: 'Apartment',
+    status: 'Rent',
+    price: 2100,
+    location: 'Seattle, WA',
+    bedrooms: 1,
+    bathrooms: 1,
+    area: 850,
+    image: 'https://images.unsplash.com/photo-1536376072261-38c75010e6c9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'David Rodriguez'
+  },
+  {
+    id: '5',
+    title: 'Commercial Office Space',
+    type: 'Commercial',
+    status: 'Rent',
+    price: 5500,
+    location: 'Chicago, IL',
+    bedrooms: 0,
+    bathrooms: 2,
+    area: 3200,
+    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'Emma Thompson'
+  },
+  {
+    id: '6',
+    title: 'Cozy Suburban Retreat',
+    type: 'House',
+    status: 'Sale',
+    price: 620000,
+    location: 'Portland, OR',
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 1900,
+    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    agent: 'Robert Taylor'
+  }
+];
